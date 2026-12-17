@@ -1,0 +1,30 @@
+﻿{
+  "project_info": {
+    "project_number": "250490266144",
+    "project_id": "pathfinder-a0eca",
+    "storage_bucket": "pathfinder-a0eca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250490266144:android:06a2638cffcdba7abfd245",
+        "android_client_info": {
+          "package_name": "com.pathfinder.pathfinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTiEHnfSi2DF1HnexsgwWVCO8Fmb_VoWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
